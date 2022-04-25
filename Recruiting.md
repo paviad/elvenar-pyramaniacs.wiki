@@ -29,6 +29,6 @@ Closing. If/when they say yes, and are accepted, we have to explain them some th
 
 Remember to also introduce and welcome them publicly in chat, and offer your and the FSs assistance where necessary. 
 
-Once a new player has joined we can’t kick them any more without good reason. I like to believe that everyone is free to play at their own pace. But accept a member who grows slow and participates very minimally, and we’ll be stuck with them. An example of this is our fellow goldbond. Took her 3 years to get a 60k score, and barely ever participates over 1k in tourneys.
+Once a new player has joined we can’t kick them any more without good reason. I like to believe that everyone is free to play at their own pace. But accept a member who grows slow and participates very minimally, and we’ll be stuck with them.
 
 *Xo, Ole*
