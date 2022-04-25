@@ -29,6 +29,6 @@ Closing. If/when they say yes, and are accepted, we have to explain them some th
 
 Remember to also introduce and welcome them publicly in chat, and offer your and the FSs assistance where necessary. 
 
-Once a new player has joined we can’t kick them any more without good reason. I like to believe that everyone is free to play at their own pace. But accept a member who grows slow and participates very minimally, and we’ll be stuck with them.
+Once a new player has joined we can’t kick them any more without good reason. I like to believe that everyone is free to play at their own pace.
 
 *Xo, Ole*
